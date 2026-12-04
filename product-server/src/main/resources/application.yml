@@ -31,12 +31,7 @@ seata:
     type: apollo
 #    type: file
     apollo:
-      apollo-meta: http://localhost:8080
-      apollo-config-service: http://localhost:8080
-      app-id: seata-server
-      namespace: application
-      apollo-accesskey-secret:
-      cluster: default
+      namespace: seata-client   # 关联的公共 namespace；选最简单做法时写 application
     file:
       name: file.conf
   registry:

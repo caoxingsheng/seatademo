@@ -1,24 +1,23 @@
-# Compiled class file
-*.class
+# Eclipse Project files
+.classpath
+.project
+.settings/
 
-# Log file
-*.log
+temp
 
-# BlueJ files
-*.ctxt
+# IntelliJ IDEA Project files
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+*.iml
+*.ipr
+*.iws
+idea
+.idea
+*/idea/
+*/.idea/
+*/target/
+target
+*/out/
+out
 
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+
